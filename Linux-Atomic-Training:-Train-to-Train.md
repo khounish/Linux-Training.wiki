@@ -29,7 +29,8 @@ edit files using  vi editor
 redirection through stdin/stdout/stderr
 using pipes and filters
 alias
-links</pre>
+links
+head , tail,tr,cut,sort </pre>
 
 **Exercise  and validate**
 exercise will include 
