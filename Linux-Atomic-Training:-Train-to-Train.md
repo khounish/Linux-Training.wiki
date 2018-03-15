@@ -1,4 +1,4 @@
-Linux  Anatomic training   is about  designing a customized course for  training enthusiasts from  Linux operating system basics to advance level through anatomic comparison with human body.  This Linux training enables a user to learn the Linux operating system  through basics to advance stages the Course will have below structure
+Linux  Atomic training   is about  training the enthusiasts through a  customized course for  training enthusiasts  This Linux training  emphasizes professional to learn how to learn  through basics to advance stages  of linux os .The Course will have below structure
 
 Basic  1 week
 1) Introduction : Emphasis on OS platform . 
@@ -8,29 +8,34 @@ Basic  1 week
      multiuser  multitasking: 
 2) Brain and Heart of  Linux OS: Kernel and Shell
 
-3) Strong Bones of OS-Linux :  The File System structure.
+3) The File System structure.
 
-4) Nerves and Vein path OS-Linux: Absolute path and relative path 
+4) Absolute path and relative path 
 
-5) Baby food  for  OS-linux :  
-Basic Commands .  
-internal commands
-external commands
-Environment variables
-login traversal
-
-Exercise  and validate/
-6)  Energy Food for OS-Linux:
-intermediate commands 
-reading manual of command
-reading files and directory listing
-changing permission of files and folders
-setting up default permission of a folder
-copy and move files
-remove files
+5) Basic Commands for  OS-linux :  
+<pre>
+Concept Internal commands & External commands
+Environment variables & login traversal of shell
+Command manual
+Printing  and reading through keyboard
+Reading files and directory listing
+Changing permission of files and folders
+Setting up default permission of a folder
+Create files and folders
+Copy and move files and folders using
+Remove files and folders
 edit files using  vi editor 
-redirection operators and mechanism through stdin/stdout/stderr
+redirection through stdin/stdout/stderr
 using pipes and filters
-using alias
-using links
+alias
+links</pre>
 
+**Exercise  and validate**
+exercise will include 
+<pre>
+  a) Exercise on setting up environment variables and automatic setup upon login
+  b) Exercise on absolute and relative path.
+  c) Exercise on  Redirection 
+  d) Exercise on Pipe and  Filters.
+
+</PRE>
