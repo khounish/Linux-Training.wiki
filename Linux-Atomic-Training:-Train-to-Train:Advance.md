@@ -6,12 +6,14 @@
 * Installing and configuring ftp server
 * Understanding networking
 * Installing and configuring ssh and trusted relationship,scp,sftp
-* understanding Web Communication
+* understand multi Tier  architecture 
+*understanding Web Communication
 * Installing and configuring DNS
 * Installing and configuring Webserver
-* installinmg and configuring Application server
+* installing and configuring Application server
 * Installing and configuring Mail Server
 * Installing and configuring Database Server
+* Installing and configuring messesage server 
 * understanding troubleshooting  Techniques
 * virtual domain setup and porting your own website
 * docker setup
