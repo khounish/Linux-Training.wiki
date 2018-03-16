@@ -7,7 +7,7 @@
 * Understanding networking
 * Installing and configuring ssh and trusted relationship,scp,sftp
 * understand multi Tier  architecture 
-*understanding Web Communication
+* understanding Web Communication
 * Installing and configuring DNS
 * Installing and configuring Webserver
 * installing and configuring Application server
